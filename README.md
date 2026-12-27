@@ -34,7 +34,7 @@ Open an issue describing the problem and expected result. Use synthetic document
 ## Roadmap
 
 - Heading hierarchy and cross-reference checks.
-- Citation format linting for OSCOLA and Tanzanian legislation.
+- Check references to Tanzanian legislation for formatting errors.
 - Reports for editors and accessibility testing.
 - Reusable legal publishing templates.
 
